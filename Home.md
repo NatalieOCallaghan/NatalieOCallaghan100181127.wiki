@@ -38,6 +38,7 @@ The user can print out the whole of the current songlist by selecting the option
 
 ### Filter songs that have over an amount of playcounts
 
+The program can output songs that have over a user-given amount of playcounts. This is done through the user selecting the option from the menu and entering the playcount they wish to filter the songlist by; the program then runs the songsOverGivenPlaycount method which runs through all of the songs in the list, compares them to the given value and decides if it should output the song.
 
 ### Song Length and Length of Songlist
 
