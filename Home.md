@@ -1,13 +1,13 @@
 Welcome to the NatalieOCallaghan100181127 wiki!
 
 ***
-
+//
 This Wiki needs to contain:
 * List of features
-* Design work/considerations (things like UML Diagrams)
+* Design work/considerations (things like UML Diagrams (class diagrams, use case diagrams, flowchart, activity diagram, sequence diagram etc..)
 * Testing evidence of features being executed (can be evidenced through exported console logs, screenshots of the output or a completed Blackbox testing table)
 * Short Evaluation
-
+//
 ***
 ## Features:
 
@@ -30,7 +30,7 @@ The user can add a song to the current songlist through selecting this option an
 
 ### Remove a song from the songlist
 
-
+The user can remove a song from the current songlist through selecting this option and inputting the name and artist of the song they wish to remove.
 
 ### Print the current songlist
 
