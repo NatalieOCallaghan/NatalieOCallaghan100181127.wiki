@@ -15,7 +15,7 @@
 <td>Entering a number that is on the menu options (any number between 1 and 7)</td>
 <td>The program carries out the correct option</td>
 <td>
-(result goes here)
+The program carried out the correct option
 
 <br>
 <br>
@@ -28,7 +28,7 @@
 <td>Entering a number that isn't on the menu options (-1 and 8)</td>
 <td>The program should produce an error and prompt the user to try again</td>
 <td>
-(result goes here)
+The program prompted the user to input a valid option
 
 <br>
 <br>
@@ -41,7 +41,7 @@
 <td>Entering a character or symbol into the menu choice input</td>
 <td>The program should produce an error and prompt the user to try again</td>
 <td>
-(result goes here)
+The program prompted the user to input a valid option
 
 <br>
 <br>
@@ -54,7 +54,7 @@
 <td>Using appropriate datatypes in the fields to add a song to the songlist</td>
 <td>The program should add the song to the songlist</td>
 <td>
-(result goes here)
+The program added the song to the songlist
 
 <br>
 <br>
@@ -67,7 +67,7 @@
 <td>Using inappropriate datatypes in fields to add a song to the songlist (using string for playcount and songlength)</td>
 <td>The program should produce an error and prompt the user to try again</td>
 <td>
-(result goes here)
+The program prompted the user to input valid data
 
 <br>
 <br>
@@ -80,7 +80,7 @@
 <td>Using appropriate datatypes and accurate inputs to remove a song from the songlist</td>
 <td>The program should remove the song from the songlist</td>
 <td>
-(result goes here)
+The song was removed from the songlist
 
 <br>
 <br>
@@ -93,7 +93,7 @@
 <td>Inputting data slightly less accurately such as not using capital letters for the song and artist names</td>
 <td>The program should remove the song from the songlist</td>
 <td>
-(result goes here)
+The song was removed from the songlist
 
 <br>
 <br>
@@ -106,8 +106,7 @@
 <td>Inputting song and artist names that aren't accurate at all</td>
 <td>The program should output that the song cannot be found and send them back to the menu</td>
 <td>
-(result goes here)
-
+The program output that the song couldn't be found and output the menu again
 <br>
 <br>
 
@@ -119,7 +118,7 @@
 <td>Entering the menu choice that runs the method to output the songlist</td>
 <td>The program should output the songlist accurately</td>
 <td>
-(result goes here)
+The songlist was accurately output
 
 <br>
 <br>
@@ -132,7 +131,7 @@
 <td>Entering an expected value for the playcount filter</td>
 <td>The program should output all songs in the playlist that have playcounts above the filter value</td>
 <td>
-(result goes here)
+The song output the correct songs that had over the filter value
 
 <br>
 <br>
@@ -233,7 +232,7 @@
 <tr>
 <td>
 
-## 1
+### 1
 
 </td>
 <td>
@@ -245,7 +244,7 @@
 <tr>
 <td>
 
-## 2
+### 2
 
 </td>
 <td>
@@ -257,7 +256,7 @@
 <tr>
 <td>
 
-## 3
+### 3
 
 </td>
 <td>
@@ -269,7 +268,7 @@
 <tr>
 <td>
 
-## 4
+### 4
 
 </td>
 <td>
@@ -281,7 +280,7 @@
 <tr>
 <td>
 
-## 5
+### 5
 
 </td>
 <td>
@@ -293,49 +292,109 @@
 <tr>
 <td>
 
-##6
+### 6
+
+</td>
+<td>
+
+![TC 6](https://github.com/NatalieOCallaghan/NatalieOCallaghan100181127/assets/145754977/0bddca30-7f02-4e1c-b1e6-7e60e5ee1005)
+
+</td>
+</tr>
+<tr>
+<td>
+
+### 7
+
+</td>
+<td>
+
+![TC 7](https://github.com/NatalieOCallaghan/NatalieOCallaghan100181127/assets/145754977/2d7829b1-1c2c-4fa3-9fab-5013a8c27de2)
+
+</td>
+</tr>
+<tr>
+<td>
+
+### 8
+
+</td>
+<td>
+
+![TC 8](https://github.com/NatalieOCallaghan/NatalieOCallaghan100181127/assets/145754977/4001610d-38f4-4f2f-834c-173f29e4a64a)
+
+</td>
+</tr>
+<tr>
+<td>
+
+### 9
+
+</td>
+<td>
+
+![TC 9](https://github.com/NatalieOCallaghan/NatalieOCallaghan100181127/assets/145754977/25270ffa-f5a7-47b5-86ac-b95f0c4954c1)
+
+</td>
+</tr>
+<tr>
+<td>
+
+### 10
+
+</td>
+<td>
+
+![TC 10](https://github.com/NatalieOCallaghan/NatalieOCallaghan100181127/assets/145754977/3b323de1-2721-4bb5-919b-3601d56f1d06)
+
+</td>
+</tr>
+<tr>
+<td>
+
+### 11
 
 </td>
 <td>--</td>
 </tr>
 <tr>
-<td>7</td>
+<td>
+
+### 12
+
+</td>
 <td>--</td>
 </tr>
 <tr>
-<td>8</td>
+<td>
+
+### 13
+
+</td>
 <td>--</td>
 </tr>
 <tr>
-<td>9</td>
+<td>
+
+### 14
+
+</td>
 <td>--</td>
 </tr>
 <tr>
-<td>10</td>
+<td>
+
+### 15
+
+</td>
 <td>--</td>
 </tr>
 <tr>
-<td>11</td>
-<td>--</td>
-</tr>
-<tr>
-<td>12</td>
-<td>--</td>
-</tr>
-<tr>
-<td>13</td>
-<td>--</td>
-</tr>
-<tr>
-<td>14</td>
-<td>--</td>
-</tr>
-<tr>
-<td>15</td>
-<td>--</td>
-</tr>
-<tr>
-<td>16</td>
+<td>
+
+### 16
+
+</td>
 <td>--</td>
 </tr>
 </tbody>
