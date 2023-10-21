@@ -14,97 +14,209 @@
 <td>1. Test that the user can select a valid option in the menu</td>
 <td>Entering a number that is on the menu options (any number between 1 and 7)</td>
 <td>The program carries out the correct option</td>
-<td>----</td>
+<td>
+(result goes here)
+
+<br>
+<br>
+
+[See evidence table](https://github.com/NatalieOCallaghan/NatalieOCallaghan100181127/wiki/Testing#evidence-table)
+</td>
 </tr>
 <tr>
 <td>2. Test how the program handles the input of an invalid option in the menu</td>
 <td>Entering a number that isn't on the menu options (-1 and 8)</td>
 <td>The program should produce an error and prompt the user to try again</td>
-<td>----</td>
+<td>
+(result goes here)
+
+<br>
+<br>
+
+[See evidence table](https://github.com/NatalieOCallaghan/NatalieOCallaghan100181127/wiki/Testing#evidence-table)
+</td>
 </tr>
 <tr>
 <td>3. Test how the program handles the input of a datatype that isn't an integer in the menu</td>
 <td>Entering a character or symbol into the menu choice input</td>
 <td>The program should produce an error and prompt the user to try again</td>
-<td>----</td>
+<td>
+(result goes here)
+
+<br>
+<br>
+
+[See evidence table](https://github.com/NatalieOCallaghan/NatalieOCallaghan100181127/wiki/Testing#evidence-table)
+</td>
 </tr>
 <tr>
 <td>4. Test to see if the user can add a song to the songlist</td>
 <td>Using appropriate datatypes in the fields to add a song to the songlist</td>
 <td>The program should add the song to the songlist</td>
-<td>----</td>
+<td>
+(result goes here)
+
+<br>
+<br>
+
+[See evidence table](https://github.com/NatalieOCallaghan/NatalieOCallaghan100181127/wiki/Testing#evidence-table)
+</td>
 </tr>
 <tr>
 <td>5. Test to see how the program handles the input of inappropriate datatypes in fields when adding a song to the songlist</td>
 <td>Using inappropriate datatypes in fields to add a song to the songlist (using string for playcount and songlength)</td>
 <td>The program should produce an error and prompt the user to try again</td>
-<td>----</td>
+<td>
+(result goes here)
+
+<br>
+<br>
+
+[See evidence table](https://github.com/NatalieOCallaghan/NatalieOCallaghan100181127/wiki/Testing#evidence-table)
+</td>
 </tr>
 <tr>
 <td>6. Test to see if the user can remove a song from the songlist</td>
 <td>Using appropriate datatypes and accurate inputs to remove a song from the songlist</td>
 <td>The program should remove the song from the songlist</td>
-<td>----</td>
+<td>
+(result goes here)
+
+<br>
+<br>
+
+[See evidence table](https://github.com/NatalieOCallaghan/NatalieOCallaghan100181127/wiki/Testing#evidence-table)
+</td>
 </tr>
 <tr>
 <td>7. Test to see if the user can remove a song from the songlist</td>
 <td>Inputting data slightly less accurately such as not using capital letters for the song and artist names</td>
 <td>The program should remove the song from the songlist</td>
-<td>----</td>
+<td>
+(result goes here)
+
+<br>
+<br>
+
+[See evidence table](https://github.com/NatalieOCallaghan/NatalieOCallaghan100181127/wiki/Testing#evidence-table)
+</td>
 </tr>
 <tr>
 <td>8. Test to see how the program handles the input of inaccurate information when removing a song from the songlist</td>
 <td>Inputting song and artist names that aren't accurate at all</td>
 <td>The program should output that the song cannot be found and send them back to the menu</td>
-<td>----</td>
+<td>
+(result goes here)
+
+<br>
+<br>
+
+[See evidence table](https://github.com/NatalieOCallaghan/NatalieOCallaghan100181127/wiki/Testing#evidence-table)
+</td>
 </tr>
 <tr>
 <td>9. Test to see if the program can output the entire songlist </td>
 <td>Entering the menu choice that runs the method to output the songlist</td>
 <td>The program should output the songlist accurately</td>
-<td>----</td>
+<td>
+(result goes here)
+
+<br>
+<br>
+
+[See evidence table](https://github.com/NatalieOCallaghan/NatalieOCallaghan100181127/wiki/Testing#evidence-table)
+</td>
 </tr>
 <tr>
 <td>10. Test to see if the program can filter the songlist by playcount </td>
 <td>Entering an expected value for the playcount filter</td>
 <td>The program should output all songs in the playlist that have playcounts above the filter value</td>
-<td>----</td>
+<td>
+(result goes here)
+
+<br>
+<br>
+
+[See evidence table](https://github.com/NatalieOCallaghan/NatalieOCallaghan100181127/wiki/Testing#evidence-table)
+</td>
 </tr>
 <tr>
 <td>11. Test to see if the user can change the theme of the program </td>
 <td>Entering a valid theme choice</td>
 <td>The program should update and accurately display the theme</td>
-<td>----</td>
+<td>
+(result goes here)
+
+<br>
+<br>
+
+[See evidence table](https://github.com/NatalieOCallaghan/NatalieOCallaghan100181127/wiki/Testing#evidence-table)
+</td>
 </tr>
 <tr>
 <td>12. Test to see if the program can output the songlist length </td>
 <td>Entering the menu choice that runs the method to output the length of the songlist</td>
 <td>The program should output the length of the songlist</td>
-<td>----</td>
+<td>
+(result goes here)
+
+<br>
+<br>
+
+[See evidence table](https://github.com/NatalieOCallaghan/NatalieOCallaghan100181127/wiki/Testing#evidence-table)
+</td>
 </tr>
 <tr>
 <td>13. Test to see if the program can output the songlist length (seconds) </td>
 <td>Entering the menu choice that runs the method to output the length of the songlist</td>
 <td>The program should output the length of the songlist in seconds</td>
-<td>----</td>
+<td>
+(result goes here)
+
+<br>
+<br>
+
+[See evidence table](https://github.com/NatalieOCallaghan/NatalieOCallaghan100181127/wiki/Testing#evidence-table)
+</td>
 </tr>
 <tr>
 <td>14. Test to see if the program can output the songlist length (minutes) </td>
 <td>Entering the menu choice that runs the method to output the length of the songlist</td>
 <td>The program should output the length of the songlist in minutes</td>
-<td>----</td>
+<td>
+(result goes here)
+
+<br>
+<br>
+
+[See evidence table](https://github.com/NatalieOCallaghan/NatalieOCallaghan100181127/wiki/Testing#evidence-table)
+</td>
 </tr>
 <tr>
 <td>15. Test to see if the program can output the songlist length (hours) </td>
 <td>Entering the menu choice that runs the method to output the length of the songlist</td>
 <td>The program should output the length of the songlist in hours </td>
-<td>----</td>
+<td>
+(result goes here)
+
+<br>
+<br>
+
+[See evidence table](https://github.com/NatalieOCallaghan/NatalieOCallaghan100181127/wiki/Testing#evidence-table)
+</td>
 </tr>
 <tr>
 <td>16. Test to see if the user can exit the program </td>
 <td>Entering the option to exit the program (7)</td>
 <td>The program should stop </td>
-<td>----</td>
+<td>
+(result goes here)
+
+<br>
+<br>
+
+[See evidence table](https://github.com/NatalieOCallaghan/NatalieOCallaghan100181127/wiki/Testing#evidence-table)
+</td>
 </tr>
 </tbody>
 </table>
@@ -137,7 +249,50 @@
 <tr>
 <td>5</td>
 <td>--</td>
-
+</tr>
+<tr>
+<td>6</td>
+<td>--</td>
+</tr>
+<tr>
+<td>7</td>
+<td>--</td>
+</tr>
+<tr>
+<td>8</td>
+<td>--</td>
+</tr>
+<tr>
+<td>9</td>
+<td>--</td>
+</tr>
+<tr>
+<td>10</td>
+<td>--</td>
+</tr>
+<tr>
+<td>11</td>
+<td>--</td>
+</tr>
+<tr>
+<td>12</td>
+<td>--</td>
+</tr>
+<tr>
+<td>13</td>
+<td>--</td>
+</tr>
+<tr>
+<td>14</td>
+<td>--</td>
+</tr>
+<tr>
+<td>15</td>
+<td>--</td>
+</tr>
+<tr>
+<td>16</td>
+<td>--</td>
 </tr>
 </tbody>
 </table>
