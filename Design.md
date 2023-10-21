@@ -16,7 +16,7 @@ Design work for the program.
 
 # Flowchart
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/NatalieOCallaghan/NatalieOCallaghan100181127/assets/145754977/e7bc9e2b-6d1b-40e3-962f-2606870d1909">
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/NatalieOCallaghan/NatalieOCallaghan100181127/assets/145754977/ef6d4e46-39bc-4d9a-9745-eb383ee6d25b">
   <source media="(prefers-color-scheme: light)" srcset="https://github.com/NatalieOCallaghan/NatalieOCallaghan100181127/assets/145754977/e7bc9e2b-6d1b-40e3-962f-2606870d1909">
   <img alt="Shows a flowchart for the music application.">
 </picture>
