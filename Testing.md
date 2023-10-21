@@ -231,27 +231,71 @@
 </thead>
 <tbody>
 <tr>
-<td>1</td>
-<td>--</td>
+<td>
+
+## 1
+
+</td>
+<td>
+
+![TC 1](https://github.com/NatalieOCallaghan/NatalieOCallaghan100181127/assets/145754977/4ab982ba-3c18-4a24-8542-d0e81427d4ad)
+
+</td>
 </tr>
 <tr>
-<td>2</td>
-<td>--</td>
+<td>
+
+## 2
+
+</td>
+<td>
+
+![TC 2](https://github.com/NatalieOCallaghan/NatalieOCallaghan100181127/assets/145754977/a372e3a5-696f-4a7a-9f1d-9f7874852a16)
+
+</td>
 </tr>
 <tr>
-<td>3</td>
-<td>--</td>
+<td>
+
+## 3
+
+</td>
+<td>
+
+![TC 3](https://github.com/NatalieOCallaghan/NatalieOCallaghan100181127/assets/145754977/3051d2f5-a916-45a8-9317-1b6973743464)
+
+</td>
 </tr>
 <tr>
-<td>4</td>
-<td>--</td>
+<td>
+
+## 4
+
+</td>
+<td>
+
+![TC 4](https://github.com/NatalieOCallaghan/NatalieOCallaghan100181127/assets/145754977/e579a417-eeea-4fe7-86cb-74d42c09d0f5)
+
+</td>
 </tr>
 <tr>
-<td>5</td>
-<td>--</td>
+<td>
+
+## 5
+
+</td>
+<td>
+
+![TC 5](https://github.com/NatalieOCallaghan/NatalieOCallaghan100181127/assets/145754977/b01496e1-eb9a-41b2-977c-94ae6701aaeb)
+
+</td>
 </tr>
 <tr>
-<td>6</td>
+<td>
+
+##6
+
+</td>
 <td>--</td>
 </tr>
 <tr>
