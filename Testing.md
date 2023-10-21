@@ -20,7 +20,7 @@ The program carried out the correct option
 <br>
 <br>
 
-[See evidence table](https://github.com/NatalieOCallaghan/NatalieOCallaghan100181127/wiki/Testing#evidence-table)
+[See evidence table](https://github.com/NatalieOCallaghan/NatalieOCallaghan100181127/wiki/Testing#1)
 </td>
 </tr>
 <tr>
@@ -33,7 +33,7 @@ The program prompted the user to input a valid option
 <br>
 <br>
 
-[See evidence table](https://github.com/NatalieOCallaghan/NatalieOCallaghan100181127/wiki/Testing#evidence-table)
+[See evidence table](https://github.com/NatalieOCallaghan/NatalieOCallaghan100181127/wiki/Testing#2)
 </td>
 </tr>
 <tr>
@@ -46,7 +46,7 @@ The program prompted the user to input a valid option
 <br>
 <br>
 
-[See evidence table](https://github.com/NatalieOCallaghan/NatalieOCallaghan100181127/wiki/Testing#evidence-table)
+[See evidence table](https://github.com/NatalieOCallaghan/NatalieOCallaghan100181127/wiki/Testing#3)
 </td>
 </tr>
 <tr>
@@ -59,7 +59,7 @@ The program added the song to the songlist
 <br>
 <br>
 
-[See evidence table](https://github.com/NatalieOCallaghan/NatalieOCallaghan100181127/wiki/Testing#evidence-table)
+[See evidence table](https://github.com/NatalieOCallaghan/NatalieOCallaghan100181127/wiki/Testing#4)
 </td>
 </tr>
 <tr>
@@ -72,7 +72,7 @@ The program prompted the user to input valid data
 <br>
 <br>
 
-[See evidence table](https://github.com/NatalieOCallaghan/NatalieOCallaghan100181127/wiki/Testing#evidence-table)
+[See evidence table](https://github.com/NatalieOCallaghan/NatalieOCallaghan100181127/wiki/Testing#5)
 </td>
 </tr>
 <tr>
@@ -85,7 +85,7 @@ The song was removed from the songlist
 <br>
 <br>
 
-[See evidence table](https://github.com/NatalieOCallaghan/NatalieOCallaghan100181127/wiki/Testing#evidence-table)
+[See evidence table](https://github.com/NatalieOCallaghan/NatalieOCallaghan100181127/wiki/Testing#6)
 </td>
 </tr>
 <tr>
@@ -98,7 +98,7 @@ The song was removed from the songlist
 <br>
 <br>
 
-[See evidence table](https://github.com/NatalieOCallaghan/NatalieOCallaghan100181127/wiki/Testing#evidence-table)
+[See evidence table](https://github.com/NatalieOCallaghan/NatalieOCallaghan100181127/wiki/Testing#7)
 </td>
 </tr>
 <tr>
@@ -110,7 +110,7 @@ The program output that the song couldn't be found and output the menu again
 <br>
 <br>
 
-[See evidence table](https://github.com/NatalieOCallaghan/NatalieOCallaghan100181127/wiki/Testing#evidence-table)
+[See evidence table](https://github.com/NatalieOCallaghan/NatalieOCallaghan100181127/wiki/Testing#8)
 </td>
 </tr>
 <tr>
@@ -123,7 +123,7 @@ The songlist was accurately output
 <br>
 <br>
 
-[See evidence table](https://github.com/NatalieOCallaghan/NatalieOCallaghan100181127/wiki/Testing#evidence-table)
+[See evidence table](https://github.com/NatalieOCallaghan/NatalieOCallaghan100181127/wiki/Testing#9)
 </td>
 </tr>
 <tr>
@@ -136,7 +136,7 @@ The song output the correct songs that had over the filter value
 <br>
 <br>
 
-[See evidence table](https://github.com/NatalieOCallaghan/NatalieOCallaghan100181127/wiki/Testing#evidence-table)
+[See evidence table](https://github.com/NatalieOCallaghan/NatalieOCallaghan100181127/wiki/Testing#10)
 </td>
 </tr>
 <tr>
@@ -144,12 +144,12 @@ The song output the correct songs that had over the filter value
 <td>Entering a valid theme choice</td>
 <td>The program should update and accurately display the theme</td>
 <td>
-(result goes here)
+The program updated the theme and displayed it successfully 
 
 <br>
 <br>
 
-[See evidence table](https://github.com/NatalieOCallaghan/NatalieOCallaghan100181127/wiki/Testing#evidence-table)
+[See evidence table](https://github.com/NatalieOCallaghan/NatalieOCallaghan100181127/wiki/Testing#11)
 </td>
 </tr>
 <tr>
@@ -157,12 +157,12 @@ The song output the correct songs that had over the filter value
 <td>Entering the menu choice that runs the method to output the length of the songlist</td>
 <td>The program should output the length of the songlist</td>
 <td>
-(result goes here)
+The program output the length of the songlist
 
 <br>
 <br>
 
-[See evidence table](https://github.com/NatalieOCallaghan/NatalieOCallaghan100181127/wiki/Testing#evidence-table)
+[See evidence table](https://github.com/NatalieOCallaghan/NatalieOCallaghan100181127/wiki/Testing#12)
 </td>
 </tr>
 <tr>
@@ -170,12 +170,12 @@ The song output the correct songs that had over the filter value
 <td>Entering the menu choice that runs the method to output the length of the songlist</td>
 <td>The program should output the length of the songlist in seconds</td>
 <td>
-(result goes here)
+The program output the length of the songlist in seconds
 
 <br>
 <br>
 
-[See evidence table](https://github.com/NatalieOCallaghan/NatalieOCallaghan100181127/wiki/Testing#evidence-table)
+[See evidence table](https://github.com/NatalieOCallaghan/NatalieOCallaghan100181127/wiki/Testing#13)
 </td>
 </tr>
 <tr>
@@ -183,12 +183,11 @@ The song output the correct songs that had over the filter value
 <td>Entering the menu choice that runs the method to output the length of the songlist</td>
 <td>The program should output the length of the songlist in minutes</td>
 <td>
-(result goes here)
-
+The program output the length of the songlist in minutes
 <br>
 <br>
 
-[See evidence table](https://github.com/NatalieOCallaghan/NatalieOCallaghan100181127/wiki/Testing#evidence-table)
+[See evidence table](https://github.com/NatalieOCallaghan/NatalieOCallaghan100181127/wiki/Testing#14)
 </td>
 </tr>
 <tr>
@@ -196,12 +195,12 @@ The song output the correct songs that had over the filter value
 <td>Entering the menu choice that runs the method to output the length of the songlist</td>
 <td>The program should output the length of the songlist in hours </td>
 <td>
-(result goes here)
+The program output the length of the songlist in hours
 
 <br>
 <br>
 
-[See evidence table](https://github.com/NatalieOCallaghan/NatalieOCallaghan100181127/wiki/Testing#evidence-table)
+[See evidence table](https://github.com/NatalieOCallaghan/NatalieOCallaghan100181127/wiki/Testing#15)
 </td>
 </tr>
 <tr>
@@ -209,12 +208,12 @@ The song output the correct songs that had over the filter value
 <td>Entering the option to exit the program (7)</td>
 <td>The program should stop </td>
 <td>
-(result goes here)
+The program stopped
 
 <br>
 <br>
 
-[See evidence table](https://github.com/NatalieOCallaghan/NatalieOCallaghan100181127/wiki/Testing#evidence-table)
+[See evidence table](https://github.com/NatalieOCallaghan/NatalieOCallaghan100181127/wiki/Testing#16)
 </td>
 </tr>
 </tbody>
@@ -355,7 +354,11 @@ The song output the correct songs that had over the filter value
 ### 11
 
 </td>
-<td>--</td>
+<td>
+
+![TC 11](https://github.com/NatalieOCallaghan/NatalieOCallaghan100181127/assets/145754977/73ff0132-d2f9-44f0-8c1c-f064d20ff53a)
+
+</td>
 </tr>
 <tr>
 <td>
@@ -363,7 +366,11 @@ The song output the correct songs that had over the filter value
 ### 12
 
 </td>
-<td>--</td>
+<td>
+
+![TC 12](https://github.com/NatalieOCallaghan/NatalieOCallaghan100181127/assets/145754977/11ad07cc-e8e7-4f7e-97e3-b36ff54bf20a)
+
+</td>
 </tr>
 <tr>
 <td>
@@ -371,7 +378,11 @@ The song output the correct songs that had over the filter value
 ### 13
 
 </td>
-<td>--</td>
+<td>
+
+![TC 13](https://github.com/NatalieOCallaghan/NatalieOCallaghan100181127/assets/145754977/964c5e90-4041-41c8-a7e1-b41dccfc3f08)
+
+</td>
 </tr>
 <tr>
 <td>
@@ -379,7 +390,11 @@ The song output the correct songs that had over the filter value
 ### 14
 
 </td>
-<td>--</td>
+<td>
+
+![TC 14](https://github.com/NatalieOCallaghan/NatalieOCallaghan100181127/assets/145754977/fb3c6a0b-7000-42d2-97af-ac9cde871a54)
+
+</td>
 </tr>
 <tr>
 <td>
@@ -387,7 +402,11 @@ The song output the correct songs that had over the filter value
 ### 15
 
 </td>
-<td>--</td>
+<td>
+
+![TC 15](https://github.com/NatalieOCallaghan/NatalieOCallaghan100181127/assets/145754977/2b56d086-1bae-4027-9ed2-3ff35b8a538c)
+
+</td>
 </tr>
 <tr>
 <td>
@@ -395,7 +414,11 @@ The song output the correct songs that had over the filter value
 ### 16
 
 </td>
-<td>--</td>
+<td>
+
+![TC 16](https://github.com/NatalieOCallaghan/NatalieOCallaghan100181127/assets/145754977/7878f1f8-9b94-4236-a3d3-70d1c6239b45)
+
+</td>
 </tr>
 </tbody>
 </table>
