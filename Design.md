@@ -1,10 +1,15 @@
 Design work for the program.
 
 # Class Diagrams
-![class diagrams drawio](https://github.com/NatalieOCallaghan/NatalieOCallaghan100181127/assets/145754977/482db335-b2e3-4faf-bda9-f2194645d7d7)
+![Light Class Diagrams](https://github.com/NatalieOCallaghan/NatalieOCallaghan100181127/assets/145754977/a397bf0a-fec6-44a7-b3e5-9d8dc722c67e#gh-light-mode-only)
+![Dark Class Diagrams](https://github.com/NatalieOCallaghan/NatalieOCallaghan100181127/assets/145754977/c0e2f9f4-a18b-4f96-bfb9-4b01afdc6784#gh-dark-mode-only)
+
 
 # Use Case Diagram
-![Use case diagram drawio](https://github.com/NatalieOCallaghan/NatalieOCallaghan100181127/assets/145754977/93478e21-954a-43c7-8714-ff41818217c8)
+![Light Use Case Diagram](https://github.com/NatalieOCallaghan/NatalieOCallaghan100181127/assets/145754977/a3c68af3-c8c0-4e47-a5e0-c62a939da85d#gh-light-mode-only)
+![Dark Use Case Diagram](https://github.com/NatalieOCallaghan/NatalieOCallaghan100181127/assets/145754977/7aa4262f-667b-4335-a371-ba37542bb42a#gh-dark-mode-only)
+
 
 # Flowchart
-![Flowchart drawio](https://github.com/NatalieOCallaghan/NatalieOCallaghan100181127/assets/145754977/90197028-1975-491b-8757-cbebf144db1d)
+![Light Flowchart](https://github.com/NatalieOCallaghan/NatalieOCallaghan100181127/assets/145754977/e7bc9e2b-6d1b-40e3-962f-2606870d1909#gh-light-mode-only)
+![Dark Flowchart](https://github.com/NatalieOCallaghan/NatalieOCallaghan100181127/assets/145754977/01735f5b-9f58-4f4c-ba98-9ed07d5e2cd1#gh-dark-mode-only)
