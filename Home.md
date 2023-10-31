@@ -1,25 +1,22 @@
-Welcome to the NatalieOCallaghan100181127 wiki!
-
 ***
-//
 This Wiki needs to contain:
-* List of features
-* Design work/considerations (things like UML Diagrams (class diagrams, use case diagrams, flowchart, activity diagram, sequence diagram etc..)
-* Testing evidence of features being executed (can be evidenced through exported console logs, screenshots of the output or a completed Blackbox testing table)
-* Short Evaluation
-//
+* [List of features](https://github.com/NatalieOCallaghan/NatalieOCallaghan100181127/wiki)
+* [Design work/considerations](https://github.com/NatalieOCallaghan/NatalieOCallaghan100181127/wiki/Design)
+* [Testing evidence of features being executed](https://github.com/NatalieOCallaghan/NatalieOCallaghan100181127/wiki/Testing)
+* [Short Evaluation](https://github.com/NatalieOCallaghan/NatalieOCallaghan100181127/wiki/Evaluation)
 ***
-## Main Features:
+## Features
+### Main Features -
 
-* Add a song to the songlist
-* Remove a song from the songlist
-* Print the current songlist
-* Filter songs that have over an amount of playcounts
+* [Add a song to the songlist](https://github.com/NatalieOCallaghan/NatalieOCallaghan100181127/wiki#add-a-song-to-the-songlist)
+* [Remove a song from the songlist](https://github.com/NatalieOCallaghan/NatalieOCallaghan100181127/wiki#remove-a-song-from-the-songlist)
+* [Print the current songlist](https://github.com/NatalieOCallaghan/NatalieOCallaghan100181127/wiki#print-the-current-songlist)
+* [Filter songs that have over an amount of playcounts](https://github.com/NatalieOCallaghan/NatalieOCallaghan100181127/wiki#filter-songs-that-have-over-an-amount-of-playcounts)
 
-## Extra Features: 
+### Extra Features - 
 
-* Adding the song length to the song class, taking these values and adding them up to get the length of the songlist
-* Simple themes (Changing text colours)
+* [Length of Songlist](https://github.com/NatalieOCallaghan/NatalieOCallaghan100181127/wiki#length-of-songlist)
+* [Simple themes](https://github.com/NatalieOCallaghan/NatalieOCallaghan100181127/wiki#simple-themes)
 
 ***
 
