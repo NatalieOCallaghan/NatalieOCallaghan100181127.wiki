@@ -1,6 +1,7 @@
 ***
-This Wiki needs to contain:
-* [List of features](https://github.com/NatalieOCallaghan/NatalieOCallaghan100181127/wiki)
+## Contents
+This Wiki contains:
+* [List of features](https://github.com/NatalieOCallaghan/NatalieOCallaghan100181127/wiki#features)
 * [Design work/considerations](https://github.com/NatalieOCallaghan/NatalieOCallaghan100181127/wiki/Design)
 * [Testing evidence of features being executed](https://github.com/NatalieOCallaghan/NatalieOCallaghan100181127/wiki/Testing)
 * [Short Evaluation](https://github.com/NatalieOCallaghan/NatalieOCallaghan100181127/wiki/Evaluation)
