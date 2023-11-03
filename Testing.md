@@ -140,11 +140,11 @@ The song output the correct songs that had over the filter value
 </td>
 </tr>
 <tr>
-<td>11. Test to see if the user can change the theme of the program </td>
-<td>Entering a valid theme choice</td>
-<td>The program should update and accurately display the theme</td>
+<td>11. Test to see how the program handles the input of an inappropriate datatype for the filter value </td>
+<td>Entering an unexpected value for the playcount filter</td>
+<td>The program should produce an error and prompt the user to try again</td>
 <td>
-The program updated the theme and displayed it successfully 
+The program prompted the user to input valid data
 
 <br>
 <br>
@@ -153,11 +153,11 @@ The program updated the theme and displayed it successfully
 </td>
 </tr>
 <tr>
-<td>12. Test to see if the program can output the songlist length </td>
-<td>Entering the menu choice that runs the method to output the length of the songlist</td>
-<td>The program should output the length of the songlist</td>
+<td>12. Test to see how the program handles the input of an inappropriate datatype when attempting to change theme</td>
+<td>Entering an invalid theme choice</td>
+<td>The program should tell the user that the theme is invalid and prompt them to try again</td>
 <td>
-The program output the length of the songlist
+The program prompted the user to input a valid theme 
 
 <br>
 <br>
@@ -166,11 +166,11 @@ The program output the length of the songlist
 </td>
 </tr>
 <tr>
-<td>13. Test to see if the program can output the songlist length (seconds) </td>
-<td>Entering the menu choice that runs the method to output the length of the songlist</td>
-<td>The program should output the length of the songlist in seconds</td>
+<td>13. Test to see if the user can change the theme of the program </td>
+<td>Entering a valid theme choice</td>
+<td>The program should update and accurately display the theme</td>
 <td>
-The program output the length of the songlist in seconds
+The program updated the theme and displayed it successfully 
 
 <br>
 <br>
@@ -179,11 +179,12 @@ The program output the length of the songlist in seconds
 </td>
 </tr>
 <tr>
-<td>14. Test to see if the program can output the songlist length (minutes) </td>
+<td>14. Test to see if the program can output the songlist length </td>
 <td>Entering the menu choice that runs the method to output the length of the songlist</td>
-<td>The program should output the length of the songlist in minutes</td>
+<td>The program should output the length of the songlist</td>
 <td>
-The program output the length of the songlist in minutes
+The program output the length of the songlist
+
 <br>
 <br>
 
@@ -191,11 +192,11 @@ The program output the length of the songlist in minutes
 </td>
 </tr>
 <tr>
-<td>15. Test to see if the program can output the songlist length (hours) </td>
+<td>15. Test to see if the program can output the songlist length (seconds) </td>
 <td>Entering the menu choice that runs the method to output the length of the songlist</td>
-<td>The program should output the length of the songlist in hours </td>
+<td>The program should output the length of the songlist in seconds</td>
 <td>
-The program output the length of the songlist in hours
+The program output the length of the songlist in seconds
 
 <br>
 <br>
@@ -204,7 +205,32 @@ The program output the length of the songlist in hours
 </td>
 </tr>
 <tr>
-<td>16. Test to see if the user can exit the program </td>
+<td>16. Test to see if the program can output the songlist length (minutes) </td>
+<td>Entering the menu choice that runs the method to output the length of the songlist</td>
+<td>The program should output the length of the songlist in minutes</td>
+<td>
+The program output the length of the songlist in minutes
+<br>
+<br>
+
+[See evidence table](https://github.com/NatalieOCallaghan/NatalieOCallaghan100181127/wiki/Testing#16)
+</td>
+</tr>
+<tr>
+<td>17. Test to see if the program can output the songlist length (hours) </td>
+<td>Entering the menu choice that runs the method to output the length of the songlist</td>
+<td>The program should output the length of the songlist in hours </td>
+<td>
+The program output the length of the songlist in hours
+
+<br>
+<br>
+
+[See evidence table](https://github.com/NatalieOCallaghan/NatalieOCallaghan100181127/wiki/Testing#17)
+</td>
+</tr>
+<tr>
+<td>18. Test to see if the user can exit the program </td>
 <td>Entering the option to exit the program (7)</td>
 <td>The program should stop </td>
 <td>
@@ -213,7 +239,7 @@ The program stopped
 <br>
 <br>
 
-[See evidence table](https://github.com/NatalieOCallaghan/NatalieOCallaghan100181127/wiki/Testing#16)
+[See evidence table](https://github.com/NatalieOCallaghan/NatalieOCallaghan100181127/wiki/Testing#18)
 </td>
 </tr>
 </tbody>
@@ -348,6 +374,7 @@ The program stopped
 
 </td>
 </tr>
+
 <tr>
 <td>
 
@@ -356,10 +383,11 @@ The program stopped
 </td>
 <td>
 
-![TC 11](https://github.com/NatalieOCallaghan/NatalieOCallaghan100181127/assets/145754977/73ff0132-d2f9-44f0-8c1c-f064d20ff53a)
+![image](https://github.com/NatalieOCallaghan/NatalieOCallaghan100181127/assets/145754977/0d3f9ec7-b9fe-46f0-8cda-928d0684cfe1)
 
 </td>
 </tr>
+
 <tr>
 <td>
 
@@ -368,19 +396,17 @@ The program stopped
 </td>
 <td>
 
-![TC 12](https://github.com/NatalieOCallaghan/NatalieOCallaghan100181127/assets/145754977/11ad07cc-e8e7-4f7e-97e3-b36ff54bf20a)
+![TC 11](https://github.com/NatalieOCallaghan/NatalieOCallaghan100181127/assets/145754977/73ff0132-d2f9-44f0-8c1c-f064d20ff53a)
 
 </td>
 </tr>
-<tr>
-<td>
 
 ### 13
 
 </td>
 <td>
 
-![TC 13](https://github.com/NatalieOCallaghan/NatalieOCallaghan100181127/assets/145754977/964c5e90-4041-41c8-a7e1-b41dccfc3f08)
+![image](https://github.com/NatalieOCallaghan/NatalieOCallaghan100181127/assets/145754977/a6b4819e-0fbf-4b55-b6bb-bde3a3202ccb)
 
 </td>
 </tr>
@@ -392,7 +418,7 @@ The program stopped
 </td>
 <td>
 
-![TC 14](https://github.com/NatalieOCallaghan/NatalieOCallaghan100181127/assets/145754977/fb3c6a0b-7000-42d2-97af-ac9cde871a54)
+![TC 12](https://github.com/NatalieOCallaghan/NatalieOCallaghan100181127/assets/145754977/11ad07cc-e8e7-4f7e-97e3-b36ff54bf20a)
 
 </td>
 </tr>
@@ -404,7 +430,7 @@ The program stopped
 </td>
 <td>
 
-![TC 15](https://github.com/NatalieOCallaghan/NatalieOCallaghan100181127/assets/145754977/2b56d086-1bae-4027-9ed2-3ff35b8a538c)
+![TC 13](https://github.com/NatalieOCallaghan/NatalieOCallaghan100181127/assets/145754977/964c5e90-4041-41c8-a7e1-b41dccfc3f08)
 
 </td>
 </tr>
@@ -412,6 +438,30 @@ The program stopped
 <td>
 
 ### 16
+
+</td>
+<td>
+
+![TC 14](https://github.com/NatalieOCallaghan/NatalieOCallaghan100181127/assets/145754977/fb3c6a0b-7000-42d2-97af-ac9cde871a54)
+
+</td>
+</tr>
+<tr>
+<td>
+
+### 17
+
+</td>
+<td>
+
+![TC 15](https://github.com/NatalieOCallaghan/NatalieOCallaghan100181127/assets/145754977/2b56d086-1bae-4027-9ed2-3ff35b8a538c)
+
+</td>
+</tr>
+<tr>
+<td>
+
+### 18
 
 </td>
 <td>
